@@ -1,2 +1,9 @@
-Welcome to the OTN wiki!
-Please select an option from the right pane.
+# OTN Wiki/Manual
+## Please select an option from the right pane, or see the table of contents below.
+
+## Table of Contents
+### Basic Operations
+[Setup](https://github.com/sparrdrem/otn/wiki/1-Setup)................................................... 1
+[Printing](https://github.com/sparrdrem/otn/wiki/2-Printing)................................................ 2
+[Conversion](https://github.com/sparrdrem/otn/wiki/3-Conversion).................................................. 3
+[Settings](https://github.com/sparrdrem/otn/wiki/4-Settings)............................................... 4

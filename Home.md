@@ -3,7 +3,7 @@
 
 ## Table of Contents
 ### Basic Operations
-[Setup](https://github.com/sparrdrem/otn/wiki/1-Setup)................................................... 1
-[Printing](https://github.com/sparrdrem/otn/wiki/2-Printing)................................................ 2
-[Conversion](https://github.com/sparrdrem/otn/wiki/3-Conversion).................................................. 3
-[Settings](https://github.com/sparrdrem/otn/wiki/4-Settings)............................................... 4
+[Setup](https://github.com/sparrdrem/otn/wiki/1-Setup)................................................... 1 <br />
+[Printing](https://github.com/sparrdrem/otn/wiki/2-Printing)................................................ 2 <br />
+[Conversion](https://github.com/sparrdrem/otn/wiki/3-Conversion).................................................. 3 <br />
+[Settings](https://github.com/sparrdrem/otn/wiki/4-Settings)............................................... 4 <br />
